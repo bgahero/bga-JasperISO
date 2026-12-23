@@ -14,9 +14,32 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-3B82F6?style=for-the-badge)](LICENSE)
 [![Build & Release](https://img.shields.io/github/actions/workflow/status/bgahero/bga-JasperISO/build.yml?style=for-the-badge&label=Windows%20CI)](.github/workflows/build.yml)
 
-[Features](#-features) • [Supported Layouts](#-supported-disc-layouts) • [GUI Mode](#-gui-mode) • [CLI Cookbook](#-cli-cookbook) • [Build from Source](#-build-from-source) • [Architecture](#-architecture)
+[1-Click Install](#-1-click-install-windows) • [Features](#-features) • [Supported Layouts](#-supported-disc-layouts) • [GUI Mode](#-gui-mode) • [CLI Cookbook](#-cli-cookbook) • [Build from Source](#-build-from-source) • [Architecture](#-architecture)
 
 </div>
+
+---
+
+## ⚡ 1-Click Install (Windows)
+
+No Rust toolchain or build step needed — grab the ready-to-run portable `bga-JasperISO.exe` from the latest GitHub Release.
+
+### Option 1 — Direct 1-Click `.exe` Download
+
+[![Download bga-JasperISO.exe](https://img.shields.io/badge/Download-bga--JasperISO.exe-2EA043?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/bgahero/bga-JasperISO/releases/latest/download/bga-JasperISO.exe)
+
+- **[⬇ Download `bga-JasperISO.exe`](https://github.com/bgahero/bga-JasperISO/releases/latest/download/bga-JasperISO.exe)** — portable single file, no installation and no Rust required. Double-click it to open the GUI, or run it from a terminal for CLI commands.
+- **[📦 All releases](https://github.com/bgahero/bga-JasperISO/releases/latest)** — release notes and downloadable assets.
+
+### Option 2 — 1-Line PowerShell Installer
+
+Open **PowerShell** and paste:
+
+```powershell
+irm https://raw.githubusercontent.com/bgahero/bga-JasperISO/main/install.ps1 | iex
+```
+
+This installs the latest release to `%LOCALAPPDATA%\Programs\bga-JasperISO\` (per-user, no admin rights needed) and creates **Desktop** and **Start Menu** shortcuts. Re-run the same command at any time to update to the newest release.
 
 ---
 
