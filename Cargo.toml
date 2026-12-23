@@ -1,0 +1,33 @@
+[package]
+name = "bga-JasperISO"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.83"
+description = "bga-JasperISO: inspect and extract Xbox 360 ISO images (XDVDFS / XGD1 / XGD2 / XGD3)"
+license = "MIT"
+repository = "https://github.com/bgahero/bga-JasperISO"
+publish = false
+
+[lib]
+name = "bga_jasper_iso"
+path = "src/lib.rs"
+
+[[bin]]
+name = "bga-JasperISO"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "=4.5.61", features = ["derive"] }
+eframe = { version = "=0.31.1", default-features = true, features = ["default_fonts", "glow"] }
+rfd = "=0.15.4"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
+
+[profile.dev]
+opt-level = 1

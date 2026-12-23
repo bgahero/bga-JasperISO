@@ -1,0 +1,6 @@
+/target/
+/dist/
+*.iso
+*.exe
+!dist/.gitkeep
+.DS_Store
